@@ -1,0 +1,49 @@
+monitor_financial_news:
+  description: >
+    Monitor and analyze the current news and updates related to
+      California wildfires, with a particular focus on summarizing  wildfire news.
+    Identify and summarize the most relevant and impactful news items
+    that could give a better understanding of the recent situation.
+    Utilize Broadcastify APIs/x/facebook and real-time wildfire data tools to
+    gather today's information. 
+  expected_output: >
+    A detailed summary report highlighting the most impactful wildfire
+    news and updates related to the current wildfire  situation. This report should include
+    key insights and their potential implications for the market and
+    content strategy.
+
+analyze_market_data:
+  description: >
+    Analyze wildfire data with a focus on the current condition
+    to process large datasets and generate an actionable list with names, conditions, area and remarks.
+    Pay special attention to details of the past wildfire situation.
+  expected_output: >
+    A comprehensive details of past wildfire data analysis report in   California.
+
+create_content:
+  description: >
+    Based on the insights provided by the Market News Monitor and
+    Data Analyst agents, create a detailed content report.
+  expected_output: >
+    A collection of high-quality content pieces related to the current wildfire situation,
+    including blog posts and social media updates, complete with
+    integrated multimedia elements.
+
+quality_assurance:
+  description: >
+    Review and refine the content created on the current wildfire situation to ensure it
+    meets the highest standards of accuracy, clarity, and brand
+    alignment. Thoroughly proofread and edit the content, checking
+    for errors, inconsistencies, and alignment with the brand voice.
+    Ensure that the content accurately reflects the key insights and
+    recommendations provided by the Data Analyst and Market News
+    Monitor agents. Ensure that the final content is well-formatted
+    in markdown, using appropriate headers, bullet points, links,
+    and other markdown features to enhance readability and engagement.
+  expected_output: >
+    A finalized set of content pieces related to the current wildfire situation, thoroughly
+    reviewed, and formatted in markdown. The content should be
+    well-structured, with appropriate use of headers, bullet points,
+    links, and other markdown features to ensure it is both visually
+    appealing and easy to read. Each section should have at least 2
+    paragraphs.
